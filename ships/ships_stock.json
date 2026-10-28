@@ -1,6 +1,6 @@
 {
  "_source": "Star Citizen entities/spaceships loadout (StarBreaker)",
- "_extracted": "2026-10-09T21:37:38",
+ "_extracted": "2026-10-28T01:41:12",
  "ships": {
   "AEGS_Avenger_Stalker": {
    "powerplant": {
@@ -7911,6 +7911,37 @@
     },
     "label": "Banu Defender",
     "desc": "Manufacturer: Banu \\nFocus: Light Fighter\\n\\nMeet the Banu Defender, a multi-crew fighter whose patchwork design highlights technology from a variety of species. Featuring modest accommodations for its crew and easy access to components, the Defender gets its name from the role it serves: the first line of defense against enemy attacks. That's why the Defender makes the ideal companion to the Merc"
+   }
+  },
+  "CNOU_HoverQuad": {
+   "powerplant": {
+    "name": "Radix",
+    "size": 0,
+    "grade": 3,
+    "class": "Civilian",
+    "itype": "PowerPlant",
+    "count": 1
+   },
+   "cooler": {
+    "name": "Fridan",
+    "size": 0,
+    "grade": 3,
+    "class": "Civilian",
+    "itype": "Cooler",
+    "count": 1
+   },
+   "info": {
+    "role": "Passenger",
+    "career": "Exploration",
+    "crew": 1,
+    "movement": "Spaceship",
+    "dims": {
+     "x": 1.32,
+     "y": 1.45,
+     "z": 5.15
+    },
+    "label": "C.O. HoverQuad",
+    "desc": "Manufacturer: Consolidated Outland\\nFocus: Passenger\\n\\nDesigned as a companion ground vehicle for the Nomad, the HoverQuad's sleek angular frame utilizes four grav-lev pads for maximum maneuverability, making it the perfect transport across all kinds of surfaces."
    }
   },
   "CNOU_Mustang_Alpha": {
